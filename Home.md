@@ -1,1 +1,3 @@
-Welcome to the aublog wiki!
+Moved to GitHub
+
+https://github.com/ilanguage/Aublog
